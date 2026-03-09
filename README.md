@@ -60,12 +60,22 @@ Hald:
 
 * Pillow
 
-  
+
+
+### Setting up a virtual environment
 
 ```Shell
+# Create a virtual environment
+python3 -m venv venv
 
-$ pip install numpy pillow
+# Activate the virtual environment
+# On macOS/Linux:
+source venv/bin/activate
+# On Windows:
+venv\Scripts\activate
 
+# Install dependencies
+pip install -r requirements.txt
 ```
 
   
